@@ -1,7 +1,5 @@
 # Latihan-UAS
-Latihan materi Git &amp; GitHub untuk UAS LTIK 2026
-
-latihan untuk UAS LTIK SEMESTER 1 2026
+Latihan materi Git &amp; GitHub untuk UAS LTIK 2026/2027
 
 MOCHAMMAD SHIFAN AZARIA
 UNIVERSITAS PENDIDIKAN INDONESIA
